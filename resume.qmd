@@ -4,7 +4,7 @@ layout: cv
 # Jenny Asquith
 
 <div id="webaddress">
-<a href="github.com/lillyasquith">Github</a>
+<a href="https://github.com/lillyasquith">Github</a>
 | <a href="https://www.linkedin.com/in/jennyasquith/">Linked In</a>
 <!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
 | <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
@@ -14,6 +14,8 @@ layout: cv
 
 ### EDUCATION
 `Expected graduation: Aug 2027`
+
+
 __Bachelor of Science in Data Science__
 
 
