@@ -1,91 +1,82 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Jenny Asquith
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="github.com/lillyasquith">Github</a>
+| <a href="https://www.linkedin.com/in/jennyasquith/">Linked In</a>
 <!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
 | <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
 </div>
 
 
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+## EDUCATION
+__Bachelor of Science in Data Science__
 
 
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
+_Brigham Young University - Idaho_
 
 
-## Education
+__GPA: 3.89__
 
-`1654-1660`
-__The King's School, Grantham.__
-
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- Relevant Coursework: Python Programming, Data Science with Python, SQL, Cloud Foundations, Data Warehousing, Big Data Programming and Analytics (In Progress), DevOps (In Progress), Cloud Data Engineering (In Progress) 
+- Clubs/Organizations: BYU-Idaho Data Science Society, BYU-Idaho Women in STEM 
 
 
-
-## Awards
-
-`2012`
-President, *Royal Society*, London, UK
-
-Associate, *French Academy of Science*, Paris, France
+## SKILLS
+- Proficient: Python, SQL 
+- Moderate: Git/GitHub, Excel, Data Transformation, ETL Workflows, JavaScript, HTML/CSS 
+- Beginner: Tableau, Linux CLI, AWS Fundamentals, REST API Concepts, AI tools 
 
 
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+## EXPERIENCE
+`Aug 2026 - Present` 
 
 
-## Occupation
+__Beginner Python Programing Instructor__
 
-`1600`
-__Royal Mint__, London
 
-- Warden
-- Minted coins
+_Self Employed | Nonprofit_
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+- Create and facilitate a beginner Python course covering fundamental programming concepts 
+- Provide individualized support and feedback to help students understand programming concepts, 
+practice coding skills, and build confidence
+
+`Nov 2024 - Present`
+
+
+__Vietnamese Instructor - Missionary Training Center__
+
+
+_The Church of Jesus Christ of Latter-day Saints_
+
+- Design and deliver immersive Vietnamese language and cultural instruction to senior missionaries 
+using a gospel-centered curriculum 
+- Coordinate with peers and leadership to exchange knowledge, evaluate progress, refine teaching 
+approaches, and ensure alignment with MTC training standards 
+
+## VOLUNTEER EXPERIENCE
+`Feb 2017 - Aug 2018 `
+
+
+__Full Time Volunteer Representative in Japan__ 
+
+
+_The Church of Jesus Christ of Latter-day Saints_
+
+- Conducted English classes, supported cultural and religious outreach, and mentored new volunteers 
+in communication and teaching skills 
+- Gained proficiency in Japanese and developed interpersonal, leadership, and cross-cultural 
+communication skills 
+
+## ADDITIONAL INFORMATION 
+- Soft skills: Detail oriented, Critical thinking, Teamwork & collaboration, Work ethics, Digital 
+technology, Eagerness to learn, Strong communication skills 
+- Certifications: Web and Computer Programing Certificate (2024), Web Development (2026) 
 
 
 
 <!-- ### Footer
 
-Last updated: May 2013 -->
+Last updated: December 2026 -->
