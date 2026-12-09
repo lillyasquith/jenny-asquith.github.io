@@ -21,7 +21,7 @@ _Brigham Young University - Idaho_
 __GPA: 3.89__
 
 - Relevant Coursework: Python Programming, Data Science with Python, SQL, Cloud Foundations, Data Warehousing, Big Data Programming and Analytics (In Progress), DevOps (In Progress), Cloud Data Engineering (In Progress) 
-- Clubs/Organizations: BYU-Idaho Data Science Society, BYU-Idaho Women in STEM 
+- Clubs/ Organizations: BYU-Idaho Data Science Society, BYU-Idaho Women in STEM 
 
 
 ### SKILLS
