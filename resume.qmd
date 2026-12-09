@@ -13,7 +13,7 @@ layout: cv
 
 
 ### EDUCATION
-`Expected graduation: Aug 2027`
+`Expected Graduation: Aug 2027`
 
 
 __Bachelor of Science in Data Science__
@@ -50,7 +50,7 @@ _Self Employed | Nonprofit_
 practice coding skills, and build confidence
 
 
-t
+
 `Nov 2024 - Present`
 
 
