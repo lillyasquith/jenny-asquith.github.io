@@ -11,7 +11,9 @@ layout: cv
 </div>
 
 
+
 ### EDUCATION
+`Expected graduation: Aug 2027`
 __Bachelor of Science in Data Science__
 
 
@@ -24,17 +26,19 @@ __GPA: 3.89__
 - Clubs/ Organizations: BYU-Idaho Data Science Society, BYU-Idaho Women in STEM 
 
 
+
 ### SKILLS
 - Proficient: Python, SQL 
 - Moderate: Git/GitHub, Excel, Data Transformation, ETL Workflows, JavaScript, HTML/CSS 
 - Beginner: Tableau, Linux CLI, AWS Fundamentals, REST API Concepts, AI tools 
 
 
+
 ### EXPERIENCE
 `Aug 2026 - Present` 
 
 
-__Beginner Python Programing Instructor__
+__Beginner Python Programing Instructor__  
 
 
 _Self Employed | Nonprofit_
@@ -43,10 +47,12 @@ _Self Employed | Nonprofit_
 - Provide individualized support and feedback to help students understand programming concepts, 
 practice coding skills, and build confidence
 
+
+t
 `Nov 2024 - Present`
 
 
-__Vietnamese Instructor - Missionary Training Center__
+__Vietnamese Instructor - Missionary Training Center__  
 
 
 _The Church of Jesus Christ of Latter-day Saints_
@@ -56,11 +62,13 @@ using a gospel-centered curriculum
 - Coordinate with peers and leadership to exchange knowledge, evaluate progress, refine teaching 
 approaches, and ensure alignment with MTC training standards 
 
+
+
 ### VOLUNTEER EXPERIENCE
 `Feb 2017 - Aug 2018 `
 
 
-__Full Time Volunteer Representative in Japan__ 
+__Full Time Volunteer Representative in Japan__  
 
 
 _The Church of Jesus Christ of Latter-day Saints_
