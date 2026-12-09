@@ -11,7 +11,7 @@ layout: cv
 </div>
 
 
-## EDUCATION
+### EDUCATION
 __Bachelor of Science in Data Science__
 
 
@@ -24,13 +24,13 @@ __GPA: 3.89__
 - Clubs/Organizations: BYU-Idaho Data Science Society, BYU-Idaho Women in STEM 
 
 
-## SKILLS
+### SKILLS
 - Proficient: Python, SQL 
 - Moderate: Git/GitHub, Excel, Data Transformation, ETL Workflows, JavaScript, HTML/CSS 
 - Beginner: Tableau, Linux CLI, AWS Fundamentals, REST API Concepts, AI tools 
 
 
-## EXPERIENCE
+### EXPERIENCE
 `Aug 2026 - Present` 
 
 
@@ -56,7 +56,7 @@ using a gospel-centered curriculum
 - Coordinate with peers and leadership to exchange knowledge, evaluate progress, refine teaching 
 approaches, and ensure alignment with MTC training standards 
 
-## VOLUNTEER EXPERIENCE
+### VOLUNTEER EXPERIENCE
 `Feb 2017 - Aug 2018 `
 
 
@@ -70,7 +70,7 @@ in communication and teaching skills
 - Gained proficiency in Japanese and developed interpersonal, leadership, and cross-cultural 
 communication skills 
 
-## ADDITIONAL INFORMATION 
+### ADDITIONAL INFORMATION 
 - Soft skills: Detail oriented, Critical thinking, Teamwork & collaboration, Work ethics, Digital 
 technology, Eagerness to learn, Strong communication skills 
 - Certifications: Web and Computer Programing Certificate (2024), Web Development (2026) 
