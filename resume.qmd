@@ -7,7 +7,7 @@ layout: cv
 <a href="https://github.com/lillyasquith">Github</a>
 | <a href="https://www.linkedin.com/in/jennyasquith/">Linked In</a>
 <!-- | <a href="https://yourusername.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a> -->
-| <a href="https://jenny-asquith.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a>
+| <a href="https://lillyasquith.github.io/datascience_portfolio/gh-pages/resume.pdf">Download PDF</a>
 </div>
 
 
